@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "AI Music Visualizer",
+    "slug": "ai-music-visualizer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.visualizer.aimusic",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "This app uses the microphone to analyze audio from music playing on your device and generate reactive visuals."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#000000"
+      },
+      "package": "com.visualizer.aimusic",
+      "permissions": ["RECORD_AUDIO"]
+    },
+    "plugins": [
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow AI Music Visualizer to access your microphone to react to music."
+        }
+      ]
+    ]
+  }
+}
