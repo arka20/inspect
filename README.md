@@ -71,3 +71,7 @@ src/
 
 - iOS 13+ or Android 8+
 - Microphone permission (for audio reactivity)
+
+## Also in this repo
+
+- [`mac-eq/`](mac-eq/): **Bass Tamer**, a macOS system-wide equalizer for taming bass-heavy speakers.
